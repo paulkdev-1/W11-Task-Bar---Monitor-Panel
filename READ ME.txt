@@ -1,0 +1,59 @@
+MONITOR PANEL
+by M3tou, github.com/paulkdev-1
+
+A small bar on the empty left side of the Windows 11 taskbar. It shows your
+network, processor, graphics card, memory, disks and protection at a glance.
+Click a tile for details.
+
+Needs: Windows 11, 64-bit, with the taskbar icons centred.
+
+
+INSTALL
+
+1. Right-click the zip and choose "Extract All". Pick a folder you will keep,
+   for example a folder named Monitor Panel in your user folder.
+   Do not run it from inside the zip.
+2. Open monitor-panel.exe in that folder.
+3. Right-click the bar, or click the shield icon near the clock, for the menu.
+   There you can open the settings, turn on "Start with Windows", or close it.
+
+Or, if you have Git for Windows: open Git Bash in the extracted folder and run
+   bash install.sh
+It copies the program to Apps\Monitor Panel in your user folder and starts it.
+
+
+IF WINDOWS SHOWS A WARNING
+
+This is a free program without a paid signature, so Windows does not know who
+made it and may say "Windows protected your PC". If you trust where you got it,
+click "More info" and then "Run anyway".
+
+On PCs with Smart App Control turned on, Windows may block it completely.
+We do not advise turning that protection off for this program.
+
+
+WHAT IT DOES AND DOES NOT DO
+
+- It never asks for administrator rights.
+- It does not use the internet and sends nothing anywhere.
+- It only reads. The only things it saves are its settings, a small record of
+  disk health and the license, all in its own folder, and a start-up entry if
+  you turn on "Start with Windows".
+
+
+REMOVE
+
+1. In the menu, untick "Start with Windows".
+2. In the menu, choose "Close Monitor Panel".
+3. Delete the folder.
+
+If you used install.sh, run this in Git Bash instead:  bash uninstall.sh
+
+
+AGREEMENT
+
+Monitor Panel is free to use, change and share. It comes with no guarantee.
+You use it at your own risk, and the maker is not responsible for any damage
+or loss that comes from using it. Its readings, including disk health and
+protection, can be wrong or incomplete: always keep backups.
+The full terms are in LICENSE.txt.
