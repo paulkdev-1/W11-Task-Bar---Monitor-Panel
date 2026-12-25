@@ -1,6 +1,0 @@
-target/
-Release/
-For GitHub/
-*.log
-*.settings
-*.health
