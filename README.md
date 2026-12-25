@@ -1,6 +1,6 @@
 # Monitor Panel
 
-A small bar on the empty left side of the Windows 11 taskbar. It shows your network, processor, graphics card, memory, disks and protection at a glance. Click a tile for details.
+A small bar on the empty part of the Windows 11 taskbar, before the Start button. It shows your network, processor, graphics card, memory, disks and protection at a glance. Click a tile for details.
 
 ![The bar](pictures/bar.png)
 
@@ -45,7 +45,7 @@ To use another folder: `INSTALL_DIR="/d/Tools/Monitor Panel" bash install.sh`
 
 Right-click the bar, or click the shield icon near the clock, for the settings, "Start with Windows" and the rest.
 
-It needs 64-bit Windows 11 with centred taskbar icons.
+It needs 64-bit Windows 11 with centred taskbar icons. The taskbar can be at the bottom, top, left or right of the screen; at the left or right the tiles are stacked. With the icons aligned to the left (or to the top, on a side taskbar) there is no empty part, so the bar hides.
 
 The program has no paid signature, so Windows may say "Windows protected your PC". If you trust this page, click **More info**, then **Run anyway**. PCs with Smart App Control turned on may block it completely.
 
@@ -70,7 +70,7 @@ If you only extracted the zip: untick "Start with Windows" in the menu, choose "
 
 ## Known limits
 
-- It has been tested on one PC so far. Display scaling other than 100%, an auto-hidden taskbar, RAID sets and SAS disks are built for but untested.
+- It has been tested on one PC so far. Display scaling other than 100%, an auto-hidden taskbar, RAID sets and SAS disks are built for but untested. A taskbar at the top, left or right was tested with a pretend taskbar only, not yet with the real one.
 - It shows on the main screen's taskbar only.
 - Power and fan percentage of the graphics card are shown for NVIDIA cards only.
 
